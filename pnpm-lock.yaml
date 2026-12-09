@@ -1889,8 +1889,8 @@ packages:
       typescript:
         optional: true
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   csstype@3.2.4:
@@ -5305,7 +5305,7 @@ snapshots:
     optionalDependencies:
       typescript: 7.0.2
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -5617,7 +5617,7 @@ snapshots:
   extension-create@4.2.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
       axios: 1.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       fflate: 0.8.3
       go-git-it: 5.1.7
       pintor: 0.3.0
@@ -5643,7 +5643,7 @@ snapshots:
       browser-extension-manifest-fields: 3.0.3
       case-sensitive-paths-webpack-plugin: 2.4.0
       content-security-policy-parser: 0.6.0
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       dotenv: 18.0.10
       es-module-lexer: 3.0.5
       extension-from-store: 0.2.5
@@ -5691,7 +5691,7 @@ snapshots:
 
   extension-install@4.2.0:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       pintor: 0.3.0
 
   extension@4.2.0(@swc/helpers@0.5.24)(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(svelte@5.58.0)(typescript@7.0.2)(webpack@5.112.2(lightningcss@1.33.0)(postcss@8.5.33)):
